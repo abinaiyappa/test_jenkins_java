@@ -8,6 +8,6 @@ public class TestController {
 
     @GetMapping("/test")
     public String test() {
-        return "Testing jenkins from java";
+        return "Testing jenkins from java 1";
     }
 }
